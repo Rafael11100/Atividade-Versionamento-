@@ -1,79 +1,133 @@
 # 🚀 Hub de Projetos & Portfólio Técnico
 
 ## 👤 Identificação do Estudante
-*   **Nome:** [Seu Nome Completo aqui]
+*   **Nome:** [Rafael Manzilli Mariano]
 *   **Curso:** Técnico em Desenvolvimento de Sistemas
 *   **Período:** 2º Bimestre / Ano Corrente
 
 ---
 
-## 📊 Status do Repositório
-<!-- Você pode substituir ou configurar estes badges no shields.io conforme seu repositório -->
-![Commits Convencionais](https://img.shields.io/badge/Conventional%20Commits-1.0.0-yellow?style=for-the-badge&logo=git)
-![Licença](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)
+📊 Status do Repositório
+
+"Commits Convencionais" (https://img.shields.io/badge/Conventional%20Commits-1.0.0-yellow?style=for-the-badge&logo=git)
+"Licença" (https://img.shields.io/badge/License-MIT-green?style=for-the-badge)
 
 ---
 
-## 📖 Sobre este Portfólio
-Este repositório centraliza as principais atividades práticas e projetos avaliativos desenvolvidos durante o bimestre. Ele serve como uma vitrine técnica do meu aprendizado prático e reflete a consolidação de conceitos fundamentais de desenvolvimento de software, banco de dados, infraestrutura e inteligência artificial.
+📖 Sobre este Portfólio
 
-A própria gestão deste repositório foi realizada seguindo boas práticas de mercado, utilizando o padrão **Conventional Commits** para padronização e organização do histórico de commits.
+Este repositório reúne os projetos e atividades desenvolvidos durante o curso de Desenvolvimento de Sistemas. Os trabalhos apresentados demonstram conhecimentos em programação, banco de dados, desenvolvimento web, mobile e inteligência artificial.
 
----
-
-## 🗂️ Navegação Rápida
-Selecione a disciplina abaixo para visualizar os projetos, explicações e instruções de uso de cada um deles:
-
-1.  [📱 Desenvolvimento Mobile](./mobile/README.md)
-2.  [💻 Desenvolvimento Front-end](./front-end/README.md)
-3.  [⚙️ Desenvolvimento Back-end](./back-end/README.md)
-4.  [🗄️ Banco de Dados](./banco-de-dados/README.md)
-5.  [🤖 Inteligência Artificial (IA)](./ia/README.md)
-6.  [🔧 Versionamento e Gestão de Código](./versionamento/README.md)
+Além disso, o repositório utiliza boas práticas de versionamento com o padrão Conventional Commits para organização do histórico de desenvolvimento.
 
 ---
 
-## 📂 Resumo dos Projetos do Bimestre
+🗂️ Navegação Rápida
 
-### 1. 📱 Desenvolvimento Mobile
-*   **Projeto:** [Nome do aplicativo ou atividade de Mobile]
-*   **Descrição Curta:** [Descreva em uma frase o que o aplicativo faz, ex: Um app em React Native com TypeScript que consulta uma API de previsão do tempo.]
-*   **Acesso Direto:** [Ir para a pasta do projeto](./mobile/)
-
-### 2. 💻 Desenvolvimento Front-end
-*   **Projeto:** [Nome do projeto ou atividade de Front-end]
-*   **Descrição Curta:** [Descreva o projeto front-end, ex: Uma landing page responsiva e moderna usando CSS Grid e Flexbox.]
-*   **Acesso Direto:** [Ir para a pasta do projeto](./front-end/)
-
-### 3. ⚙️ Desenvolvimento Back-end
-*   **Projeto:** [Nome da API ou serviço de Back-end]
-*   **Descrição Curta:** [Descreva o back-end, ex: Uma API RESTful em Node.js com Express para controle de tarefas com autenticação.]
-*   **Acesso Direto:** [Ir para a pasta do projeto](./back-end/)
-
-### 4. 🗄️ Banco de Dados
-*   **Projeto:** [Nome da atividade ou modelagem de Banco de Dados]
-*   **Descrição Curta:** [Descreva o projeto de banco de dados, ex: Modelagem conceitual e física de um e-commerce com scripts de criação de tabelas e queries SQL.]
-*   **Acesso Direto:** [Ir para a pasta do projeto](./banco-de-dados/)
-
-### 5. 🤖 Inteligência Artificial (IA)
-*   **Projeto:** [Nome da atividade ou script de IA]
-*   **Descrição Curta:** [Descreva a atividade de IA, ex: Um script em Python que consome a API do Gemini para categorizar feedbacks de usuários automaticamente.]
-*   **Acesso Direto:** [Ir para a pasta do projeto](./ia/)
-
-### 6. 🔧 Versionamento e Gestão de Código
-*   **Projeto:** Este próprio Repositório Portfólio.
-*   **Descrição Curta:** Gestão profissional do portfólio aplicando o padrão de Conventional Commits.
-*   **Acesso Direto:** [Ir para a pasta do projeto](./versionamento/)
+1. 📱 Desenvolvimento Mobile
+2. 💻 Desenvolvimento Front-end
+3. ⚙️ Desenvolvimento Back-end
+4. 🗄️ Banco de Dados
+5. 🤖 Inteligência Artificial (IA)
+6. 🔧 Versionamento e Gestão de Código
 
 ---
 
-## ⚙️ Como Clonar e Navegar no Repositório
-Caso queira testar qualquer um dos projetos localmente, siga os passos abaixo no terminal:
+📂 Resumo dos Projetos do Bimestre
 
-1.  **Clonar o repositório:**
-    ```bash
-    git clone https://github.com/[seu-usuario]/[seu-repositorio-portfolio].git
-    ```
+1. 📱 Desenvolvimento Mobile
+
+Projeto: Sistema de Segurança Escolar Mobile
+
+Descrição Curta: Aplicativo desenvolvido em React Native e Expo Go para monitoramento escolar, permitindo visualizar alertas de presença e detecção de fumaça em tempo real.
+
+Tecnologias:
+
+- React Native
+- Expo Go
+- TypeScript
+
+---
+
+2. 💻 Desenvolvimento Front-end
+
+Projeto: Painel de Monitoramento Escolar
+
+Descrição Curta: Interface web responsiva para exibir informações dos sensores de presença e fumaça instalados na escola.
+
+Tecnologias:
+
+- HTML5
+- CSS3
+- JavaScript
+
+---
+
+3. ⚙️ Desenvolvimento Back-end
+
+Projeto: API de Monitoramento
+
+Descrição Curta: API responsável por receber os dados dos sensores e enviar informações para o aplicativo e painel web.
+
+Tecnologias:
+
+- Node.js
+- Express
+- JSON
+
+---
+
+4. 🗄️ Banco de Dados
+
+Projeto: Banco de Dados do Sistema de Segurança Escolar
+
+Descrição Curta: Estrutura de banco de dados para armazenamento dos registros de presença, alertas de fumaça e histórico de eventos.
+
+Tecnologias:
+
+- MySQL
+- SQL
+
+---
+
+5. 🤖 Inteligência Artificial (IA)
+
+Projeto: Sistema Inteligente de Alertas
+
+Descrição Curta: Estudo sobre aplicação de IA para identificação de situações de risco a partir dos dados coletados pelos sensores.
+
+Tecnologias:
+
+- Python
+- IA Generativa
+
+---
+
+6. 🔧 Versionamento e Gestão de Código
+
+Projeto: Repositório Portfólio
+
+Descrição Curta: Organização e controle de versões dos projetos utilizando Git e GitHub com Conventional Commits.
+
+---
+
+⚙️ Como Clonar e Executar
+
+Clonar o repositório
+
+git clone https://github.com/seu-usuario/seu-repositorio.git
+
+Entrar na pasta
+
+cd seu-repositorio
+
+Instalar dependências
+
+npm install
+
+Executar o projeto
+
+npx expo start
 2.  **Entrar no diretório:**
     ```bash
     cd [seu-repositorio-portfolio]
